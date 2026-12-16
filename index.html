@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1233">
+  <title>Zad Tech — تصميم تطبيقات متاجر إلكترونية</title>
+  <link rel="icon" href="data:,">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true">
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.3z"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.6a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zm0 10.2a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.4 12.2a1.5 1.5 0 0 0 1.5 1.2h8.9a1.5 1.5 0 0 0 1.5-1.2L21 8H6"/><circle cx="10" cy="21" r="1.3"/><circle cx="18" cy="21" r="1.3"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5L19.5 7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M20 12H5M11 6l-6 6 6 6"/></symbol>
+  </svg>
+
+  <header>
+    <div class="wrap header-in">
+      <a class="brand" href="#">
+        <span class="brand-mark">ZT</span>
+        <span><strong>Zad <b>Tech</b></strong><small>تصميم تطبيقات متاجر إلكترونية</small></span>
+      </a>
+      <nav class="main-nav">
+        <a href="#designs">معرض الأعمال</a><a href="#about" class="about-link">حول</a><a href="#features">المزايا</a><a href="#steps">خطوات العمل</a><a href="#faq">الأسئلة الشائعة</a><a href="#contact">تواصل معنا</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-social" href="#" aria-label="فيسبوك"><svg><use href="#i-fb"/></svg></a>
+        <a class="header-social" href="#" aria-label="إنستغرام"><svg><use href="#i-ig"/></svg></a>
+        <a class="btn btn-gold btn-header" href="https://wa.me/962782753117" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>تواصل معنا</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="home-view">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="badge"><i></i>Zad Tech — استوديو تصميم متاجر إلكترونية</span>
+          <h1>متجرك الإلكتروني…<br><span>بتصميم يبيع</span></h1>
+          <p class="lead">نصمّم لك متجرًا عصريًا، متجاوبًا، وسهل الاستخدام — بتحويل الزائر إلى عميل.</p>
+          <div class="hero-cta">
+            <a class="btn btn-wa" href="https://wa.me/962782753117" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>تواصل معنا</a>
+            <a class="btn btn-gold" href="#designs">شاهد معرض الأعمال</a>
+            <a class="btn btn-ghost" href="https://wa.me/962782753117?text=مرحباً%20Zad%20Tech،%20أرغب%20بتصميم%20تطبيق%20متجر%20إلكتروني" target="_blank" rel="noopener">اطلب تصميمك</a>
+          </div>
+          <div class="hero-points"><span><svg><use href="#i-check"/></svg>هوية لونية لكل قطاع</span><span><svg><use href="#i-check"/></svg>سلة ودفع متكامل</span><span><svg><use href="#i-check"/></svg>عربي بالكامل RTL</span></div>
+        </div>
+        <div class="hero-visual">
+          <div class="logo-card"><div class="logo-art"><span>ZAD</span><b>TECH</b><small>ONLINE STORES</small></div></div>
+          <div class="mini-phone left"><div class="mini-head"></div><div class="mini-banner"></div><div class="mini-grid"><i></i><i></i><i></i><i></i></div><b>لمسة LAMSA</b></div>
+          <div class="mini-phone right"><div class="mini-head"></div><div class="mini-banner"></div><div class="mini-grid"><i></i><i></i><i></i><i></i></div><b>Mobile Zone</b></div>
+          <div class="chip chip-one">سلة شراء ذكية</div><div class="chip chip-two">إشعارات العروض</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="designs" class="designs">
+      <div class="wrap">
+        <div class="sec-head"><h2>معرض الأعمال</h2></div>
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">كل التصاميم</button><button class="filter-btn" data-filter="acc">إكسسوارات</button><button class="filter-btn" data-filter="home">أدوات منزلية</button><button class="filter-btn" data-filter="tools">أدوات كهربائية</button><button class="filter-btn" data-filter="mobile">موبايلات</button>
+        </div>
+        <div class="designs-grid">
+          <article class="design-card" data-sector="acc"><span class="demo-tag">نموذج تصميم من Zad Tech</span>
+            <div class="phone acc-phone"><div class="phone-screen">
+              <div class="status"><b>9:41</b><span>● ● ◉</span></div>
+              <div class="app-head"><div class="store-logo">ل</div><div><b>لمسة | LAMSA</b><small>إكسسوارات وعطور فاخرة</small></div><button class="cart">♧<i>0</i></button></div>
+              <div class="search">⌕ ابحث عن ساعة، عطر، حقيبة…</div>
+              <div class="offer"><b>خصم حتى 40%</b><small>تشكيلة الموسم الجديد وصلت</small><em>ينتهي العرض 20 ديسمبر</em></div>
+              <div class="cats"><b class="on">الكل</b><span>ساعات</span><span>حقائب</span><span>عطور</span></div>
+              <div class="products">
+                <div class="product"><em>-23%</em><div class="art watch">⌚</div><b>ساعة يد بجلد طبيعي</b><small>ساعات</small><div class="stars">★★★★★ 4.8</div><strong>49.99 د.أ</strong><button>+</button></div>
+                <div class="product"><em>-29%</em><div class="art glasses">▣</div><b>نظارة شمسية UV400</b><small>نظارات</small><div class="stars">★★★★★ 4.6</div><strong>19.99 د.أ</strong><button>+</button></div>
+                <div class="product"><em>-27%</em><div class="art bag">◒</div><b>حقيبة كتف أنيقة</b><small>حقائب</small><div class="stars">★★★★★ 4.9</div><strong>39.95 د.أ</strong><button>+</button></div>
+                <div class="product"><em>-22%</em><div class="art perfume">♜</div><b>عطر عود ملكي 100 مل</b><small>عطور</small><div class="stars">★★★★★ 4.7</div><strong>34.99 د.أ</strong><button>+</button></div>
+              </div>
+              <div class="bottom-nav"><span class="active">⌂<b>الرئيسية</b></span><span>▦<b>الفئات</b></span><span>♧<b>السلة</b></span><span>♙<b>حسابي</b></span></div>
+            </div></div>
+            <h3>لمسة | LAMSA — متجر إكسسوارات</h3><a class="design-cta" href="https://wa.me/962782753117" target="_blank">أريد تصميمًا مثل هذا ←</a>
+          </article>
+
+          <article class="design-card" data-sector="home"><span class="demo-tag">نموذج تصميم من Zad Tech</span>
+            <div class="phone home-phone"><div class="phone-screen">
+              <div class="status"><b>9:41</b><span>● ● ◉</span></div>
+              <div class="app-head"><div class="store-logo">ب</div><div><b>بيتنا | Baytna Home</b><small>أثاث وأدوات منزلية</small></div><button class="cart">♧<i>0</i></button></div>
+              <div class="search">⌕ ابحث عن مصباح، كرسي، سجادة…</div>
+              <div class="offer"><b>جدّد بيتك بخصم 30%</b><small>على الإضاءة والسجاد والمطبخ</small><em>ينتهي العرض 18 ديسمبر</em></div>
+              <div class="cats"><b class="on">الكل</b><span>إضاءة</span><span>أثاث</span><span>مطبخ</span></div>
+              <div class="products">
+                <div class="product"><em>-26%</em><div class="art lamp">⌂</div><b>مصباح طاولة خشبي</b><small>إضاءة</small><div class="stars">★★★★★ 4.7</div><strong>16.95 د.أ</strong><button>+</button></div>
+                <div class="product"><em>-20%</em><div class="art chair">▰</div><b>كرسي استرخاء قماشي</b><small>أثاث</small><div class="stars">★★★★★ 4.8</div><strong>79.99 د.أ</strong><button>+</button></div>
+                <div class="product"><em>-29%</em><div class="art pots">◉</div><b>طقم قدور جرانيت 10 قطع</b><small>مطبخ</small><div class="stars">★★★★★ 4.9</div><strong>59.95 د.أ</strong><button>+</button></div>
+                <div class="product"><em>-31%</em><div class="art rug">▦</div><b>سجادة صوف عصرية</b><small>سجاد</small><div class="stars">★★★★★ 4.6</div><strong>45.00 د.أ</strong><button>+</button></div>
+              </div>
+              <div class="bottom-nav"><span class="active">⌂<b>الرئيسية</b></span><span>▦<b>الفئات</b></span><span>♧<b>السلة</b></span><span>♙<b>حسابي</b></span></div>
+            </div></div>
+            <h3>بيتنا | Baytna Home — متجر أدوات منزلية</h3><a class="design-cta" href="https://wa.me/962782753117" target="_blank">أريد تصميمًا مثل هذا ←</a>
+          </article>
+
+          <article class="design-card" data-sector="tools"><span class="demo-tag">نموذج تصميم من Zad Tech</span>
+            <div class="phone tools-phone"><div class="phone-screen">
+              <div class="status"><b>9:41</b><span>● ● ◉</span></div>
+              <div class="app-head"><div class="store-logo">W</div><div><b>ورشة برو | Warsha Pro</b><small>عدد وأدوات كهربائية احترافية</small></div><button class="cart">♧<i>0</i></button></div>
+              <div class="search">⌕ ابحث برقم الموديل أو اسم الأداة…</div>
+              <div class="offer"><b>خصم حتى 35% — عروض الورشة</b><small>ضمان سنتين على العدد الكهربائية</small><em>ينتهي العرض 31 ديسمبر</em></div>
+              <div class="cats"><b class="on">الكل</b><span>مثاقيب</span><span>مناشير</span><span>عدّ يدوية</span></div>
+              <div class="products">
+                <div class="product"><em>-23%</em><div class="art drill">⌁</div><b>مثقاب لاسلكي 20V Max</b><small>عدد كهربائية</small><div class="stars">★★★★★ 4.9</div><strong>57.99 د.أ</strong><button>+</button></div>
+                <div class="product"><em>-23%</em><div class="art saw">◔</div><b>منشار دائري 1200W</b><small>عدد كهربائية</small><div class="stars">★★★★★ 4.8</div><strong>68.50 د.أ</strong><button>+</button></div>
+                <div class="product"><em>-27%</em><div class="art driver">⌘</div><b>طقم مفكات 32 قطعة</b><small>عدد كهربائية</small><div class="stars">★★★★★ 4.7</div><strong>12.75 د.أ</strong><button>+</button></div>
+                <div class="product"><em>-25%</em><div class="art flash">◩</div><b>كشاف LED قابل للشحن</b><small>عدد كهربائية</small><div class="stars">★★★★★ 4.6</div><strong>14.95 د.أ</strong><button>+</button></div>
+              </div>
+              <div class="bottom-nav"><span class="active">⌂<b>الرئيسية</b></span><span>▦<b>الفئات</b></span><span>♧<b>السلة</b></span><span>♙<b>حسابي</b></span></div>
+            </div></div>
+            <h3>ورشة برو | Warsha Pro — متجر أدوات كهربائية</h3><a class="design-cta" href="https://wa.me/962782753117" target="_blank">أريد تصميمًا مثل هذا ←</a>
+          </article>
+
+          <article class="design-card" data-sector="mobile"><span class="demo-tag">نموذج تصميم من Zad Tech</span>
+            <div class="phone mobile-phone"><div class="phone-screen">
+              <div class="status"><b>9:41</b><span>● ● ◉</span></div>
+              <div class="app-head"><div class="store-logo">M</div><div><b>موبايل زون | Mobile Zone</b><small>هواتف وإكسسوارات تقنية</small></div><button class="cart">♧<i>0</i></button></div>
+              <div class="search">⌕ ابحث عن هاتف، سماعات، ساعة ذكية…</div>
+              <div class="offer"><b>خصم حتى 25% على أحدث الهواتف</b><small>تقسيط على 12 شهرًا بدون فوائد</small><em>العرض سارٍ حتى 25 ديسمبر</em></div>
+              <div class="cats"><b class="on">الكل</b><span>هواتف</span><span>سماعات</span><span>ساعات ذكية</span></div>
+              <div class="products">
+                <div class="product"><em>-13%</em><div class="art phone">▯</div><b>هاتف Nova X15 Pro — 256GB</b><small>هواتف</small><div class="stars">★★★★★ 4.9</div><strong>329.00 د.أ</strong><button>+</button></div>
+                <div class="product"><em>-17%</em><div class="art phone2">▯</div><b>هاتف Aura Lite — 128GB</b><small>هواتف</small><div class="stars">★★★★★ 4.5</div><strong>149.00 د.أ</strong><button>+</button></div>
+                <div class="product"><em>-27%</em><div class="art buds">◉</div><b>سماعات Buds Pro بعزل ضوضاء</b><small>سماعات</small><div class="stars">★★★★★ 4.7</div><strong>39.99 د.أ</strong><button>+</button></div>
+                <div class="product"><em>-22%</em><div class="art watch">◷</div><b>ساعة Watch Fit S2 الذكية</b><small>ساعات ذكية</small><div class="stars">★★★★★ 4.8</div><strong>69.99 د.أ</strong><button>+</button></div>
+              </div>
+              <div class="bottom-nav"><span class="active">⌂<b>الرئيسية</b></span><span>▦<b>الفئات</b></span><span>♧<b>السلة</b></span><span>♙<b>حسابي</b></span></div>
+            </div></div>
+            <h3>موبايل زون | Mobile Zone — متجر موبايلات</h3><a class="design-cta" href="https://wa.me/962782753117" target="_blank">أريد تصميمًا مثل هذا ←</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features"><div class="wrap">
+      <div class="sec-head"><span class="kicker">لماذا Zad Tech؟</span><h2>مزايا تصميم متجرك معنا</h2><p>كل تصميم نبنيه يجمع بين الشكل الجذاب وتجربة شراء مدروسة من أول ضغطة حتى إتمام الطلب.</p></div>
+      <div class="feature-grid">
+        <article><i>▯</i><h3>تصميم متجاوب</h3><p>واجهة تعمل بسلاسة على الهاتف والتابلت والكمبيوتر، لأن أغلب عملائك يتسوّقون من هواتفهم.</p></article>
+        <article><i>◫</i><h3>سلة ودفع سلس</h3><p>سلة واضحة وخطوات دفع قصيرة تقلّل تردّد العميل وتزيد نسبة إتمام الطلبات.</p></article>
+        <article><i>▥</i><h3>لوحة تحكم</h3><p>تابع طلباتك ومنتجاتك ومبيعاتك من مكان واحد، وحدّث الأسعار والمخزون بسهولة.</p></article>
+        <article><i>⌕</i><h3>بحث وفئات ذكية</h3><p>بحث سريع وفئات منظمة توصل العميل لمنتجه بثوانٍ، مهما كان عدد منتجاتك.</p></article>
+        <article><i>◆</i><h3>عروض وكوبونات</h3><p>بانرات عروض وشارات خصم وأكواد كوبون تشجّع العميل على الشراء والعودة مجددًا.</p></article>
+        <article><i>♢</i><h3>إشعارات فورية</h3><p>أخبر عملاءك بالمنتجات الجديدة والعروض وحالة طلباتهم لحظة بلحظة.</p></article>
+      </div>
+    </div></section>
+
+    <section class="steps" id="steps"><div class="wrap">
+      <div class="sec-head on-dark"><span class="kicker">كيف نعمل؟</span><h2>خطوات العمل</h2><p>من الفكرة إلى الإطلاق في أربع خطوات واضحة، وأنت معنا في كل مرحلة.</p></div>
+      <div class="steps-grid">
+        <article><b>1</b><h3>نفهم متجرك</h3><p>نتعرّف على منتجاتك وعملائك وهوية علامتك لنبني تصميمًا يناسب قطاعك فعلًا.</p></article>
+        <article><b>2</b><h3>نصمّم</h3><p>نرسم واجهات المتجر كاملة: الرئيسية، الفئات، المنتج، السلة، وإتمام الطلب.</p></article>
+        <article><b>3</b><h3>نراجع معك</h3><p>نعرض عليك التصميم ونعدّل الألوان والتفاصيل حتى يطابق ذوقك وهدفك تمامًا.</p></article>
+        <article><b>4</b><h3>نطلق</h3><p>نسلّمك التصميم جاهزًا للتنفيذ ونرافقك في خطوات الإطلاق الأولى لمتجرك.</p></article>
+      </div>
+    </div></section>
+
+    <section class="faq" id="faq"><div class="wrap">
+      <div class="sec-head"><span class="kicker">عندك سؤال؟</span><h2>الأسئلة الشائعة</h2><p>إجابات سريعة عن أكثر ما يسألنا عنه أصحاب المتاجر.</p></div>
+      <div class="faq-list">
+        <details open><summary>1. كم يستغرق تصميم الموقع الإلكتروني أو المتجر؟<span>+</span></summary><p>تختلف مدة التنفيذ حسب حجم المشروع ومتطلباته، ولكن عادةً يستغرق تصميم موقع إلكتروني من 5 إلى 10 أيام عمل، بينما قد يستغرق المتجر الإلكتروني من 10 إلى 20 يوم عمل.</p></details>
+        <details><summary>2. هل يمكنني تعديل الموقع وإدارته بنفسي بعد التسليم؟<span>+</span></summary><p>بالتأكيد! نصمم مواقع سهلة الاستخدام ونوفر لك إمكانية إدارة المحتوى والمنتجات والأسعار دون خبرة برمجية متقدمة.</p></details>
+        <details><summary>3. هل المواقع والمتاجر الإلكترونية متوافقة مع الهواتف؟<span>+</span></summary><p>نعم، جميع تصاميمنا متجاوبة مع الهواتف والأجهزة اللوحية وأجهزة الكمبيوتر.</p></details>
+        <details><summary>4. ما الذي أحتاجه للبدء في تصميم موقعي أو متجري؟<span>+</span></summary><p>كل ما نحتاجه هو فكرة واضحة عن مشروعك ونوع الموقع والأقسام أو الخدمات التي تريد عرضها.</p></details>
+      </div>
+    </div></section>
+
+    <section class="contact" id="contact"><div class="wrap"><div class="contact-card">
+      <div class="brand-mark large">ZT</div><h2>جاهز تصمّم متجرك؟</h2><p>راسلنا على واتساب وأخبرنا عن متجرك — القطاع، المنتجات، والشكل الذي تتخيّله — وسنبدأ معك من هناك.</p>
+      <div class="contact-cta"><a class="btn btn-wa" href="https://wa.me/962782753117" target="_blank"><svg><use href="#i-wa"/></svg>تواصل معنا</a><a class="wa-number" href="https://wa.me/962782753117" target="_blank"><svg><use href="#i-wa"/></svg><span>0782753117</span></a></div>
+    </div></div></section>
+  </main>
+
+  <section class="about-page" id="about"><div class="wrap about-in"><div class="brand-mark large">ZT</div><h1>حول</h1><p>في Zad Tech نصمّم تطبيقات متاجر إلكترونية احترافية بهوية تناسب قطاعك — إكسسوارات، أدوات منزلية، أدوات كهربائية، أو موبايلات — بواجهة سريعة، سلة ودفع سلس، وتجربة شراء تجعل الزائر عميلًا.</p><div class="about-cta"><a class="btn btn-wa" href="https://wa.me/962782753117" target="_blank"><svg><use href="#i-wa"/></svg>تواصل معنا</a><a class="btn btn-ghost" href="#">عودة للرئيسية</a></div></div></section>
+
+  <footer><div class="wrap footer-in"><a class="brand" href="#"><span class="brand-mark">ZT</span><span><strong>Zad <b>Tech</b></strong><small>تصميم تطبيقات متاجر إلكترونية</small></span></a><div class="footer-social"><a href="#"><svg><use href="#i-fb"/></svg></a><a href="#"><svg><use href="#i-ig"/></svg></a><a href="https://wa.me/962782753117"><svg><use href="#i-wa"/></svg></a></div><a class="footer-about" href="#about">حول</a><p>© Zad Tech — المتاجر المعروضة نماذج تصميم بأسماء شبه حقيقية للعرض.</p></div></footer>
+  <a class="wa-float" href="https://wa.me/962782753117" target="_blank" aria-label="واتساب"><svg><use href="#i-wa"/></svg></a>
+  <div class="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
